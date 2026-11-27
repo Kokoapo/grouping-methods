@@ -23,7 +23,7 @@ The goal is to compare how each algorithm recovers the underlying structure of t
 Install them with:
 
 ```bash
-pip install numpy pandas matplotlib scikit-learn
+pip install -r requirements.txt
 ```
 
 ---
