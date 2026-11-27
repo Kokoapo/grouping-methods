@@ -1,4 +1,4 @@
-import hiperparameters as hp
+import hyperparameters as hp
 
 import matplotlib.pyplot as plt
 import pandas as pd
